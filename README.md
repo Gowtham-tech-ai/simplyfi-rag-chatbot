@@ -186,26 +186,24 @@ The project is evaluated using:
 - Retrieval relevance.
 - Grounded answer quality.
 
-Detailed test cases and actual results are documented in `test_report.md`.
+Detailed test cases and actual results are documented in test_report.md.
 
 12. Screenshots
 
-The following screenshots demonstrate the working application:
-
 Chatbot Homepage
-![alt text](01_homepage-2.png)
+![Chatbot Homepage](screenshots/01_homepage.png)
 
 Factual Question and Answer
-![alt text](02_answer.png)
+![Factual Answer](screenshots/02_answer.png)
 
 Paraphrased Question
-![alt text](03_paraphrased_question.png)
+![Paraphrased Question](screenshots/03_paraphrased_question.png)
 
 Unsupported Question and Fallback
-![alt text](04_unsupported_question.png)
+![Unsupported Question](screenshots/04_unsupported_question.png)
 
 Retrieved Sources and Relevance Scores
-![alt text](05_retrieved_sources.png)
+![Retrieved Sources](screenshots/05_retrieved_sources.png)
 
 13. Limitations
 
