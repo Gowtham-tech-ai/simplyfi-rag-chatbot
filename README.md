@@ -72,6 +72,7 @@ simplyfi-rag-chatbot/
 ├── README.md
 ├── test_report.md
 ├── .gitignore
+├── .env.example
 │
 ├── data/
 │   ├── faq_data_cleaned.csv
@@ -93,18 +94,22 @@ simplyfi-rag-chatbot/
 │   ├── faq.index
 │   └── documents.json
 │
-└── .env
+└── screenshots/
+    ├── 01_homepage.png
+    ├── 02_answer.png
+    ├── 03_paraphrased_question.png
+    ├── 04_unsupported_question.png
+    └── 05_retrieved_sources.png
 
-
-The .env file must remain private and must not be uploaded to GitHub.
+The .env file contains private credentials and must never be uploaded to GitHub.
 
 6. Dataset Information
 
-Dataset: SMU FAQ Dataset  
-Institution: Saint Mary's University, Canada  
-Format: CSV  
-Original records: 250  
-Columns: question, answer
+- Dataset: SMU FAQ Dataset
+- Institution: Saint Mary's University, Canada
+- Format: CSV
+- Original records: 250
+- Columns: question, answer
 
 The dataset is used to demonstrate university FAQ retrieval and question answering.
 
@@ -112,9 +117,8 @@ The dataset is used to demonstrate university FAQ retrieval and question answeri
 
 Step 1: Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Gowtham-tech-ai/simplyfi-rag-chatbot.git
 cd simplyfi-rag-chatbot
-
 
 Step 2: Create a virtual environment
 
@@ -184,7 +188,26 @@ The project is evaluated using:
 
 Detailed test cases and actual results are documented in `test_report.md`.
 
-12. Limitations
+12. Screenshots
+
+The following screenshots demonstrate the working application:
+
+Chatbot Homepage
+![alt text](01_homepage-2.png)
+
+Factual Question and Answer
+![alt text](02_answer.png)
+
+Paraphrased Question
+![alt text](03_paraphrased_question.png)
+
+Unsupported Question and Fallback
+![alt text](04_unsupported_question.png)
+
+Retrieved Sources and Relevance Scores
+![alt text](05_retrieved_sources.png)
+
+13. Limitations
 
 - Answer quality depends on the coverage and quality of the supplied FAQ dataset.
 - The dataset represents Saint Mary's University, Canada, not SimplyFI or an Indian university.
@@ -193,7 +216,7 @@ Detailed test cases and actual results are documented in `test_report.md`.
 - The system may fail to retrieve information when a question is phrased very differently from the available records.
 - The admission information in the dataset is not a complete admission eligibility checklist.
 
-13. Future Enhancements
+14. Future Enhancements
 
 - Support CSV and JSON dataset uploads.
 - Improve hybrid retrieval and relevance reranking.
@@ -202,9 +225,13 @@ Detailed test cases and actual results are documented in `test_report.md`.
 - Support additional LLM providers.
 - Add a retrieval and answer quality dashboard.
 
-14. Author
+15. Author
 
-Project: SimplyFI RAG-Based Dataset Chatbot  
-Category: Artificial Intelligence / Generative AI  
-Primary Language: Python  
-Interface: Streamlit
+- Project: SimplyFI RAG-Based Dataset Chatbot
+- Category: Artificial Intelligence / Generative AI
+- Primary Language: Python
+- Interface: Streamlit
+
+GitHub Repository
+
+https://github.com/Gowtham-tech-ai/simplyfi-rag-chatbot
